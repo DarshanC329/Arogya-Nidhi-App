@@ -1,0 +1,27 @@
+# Gradle
+
+.gradle/
+build/
+app/build/
+
+# Local config
+
+local.properties
+
+# IDE
+
+.idea/
+*.iml
+
+# Logs
+
+*.log
+
+# APK / AAB
+
+*.apk
+*.aab
+
+# OS
+
+.DS_Store
